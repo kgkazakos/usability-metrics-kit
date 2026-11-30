@@ -20,7 +20,7 @@ from typing import Any
 # Configurable model strings (LiteLLM-style provider/model identifiers).
 BACKENDS: dict[str, str] = {
     "anthropic": "anthropic/claude-opus-4-7",
-    "gemini": "gemini/gemini-3.1-pro-preview",
+    "gemini": "gemini/gemini-4-neon",
     "openai": "openai/gpt-5.5",
 }
 
